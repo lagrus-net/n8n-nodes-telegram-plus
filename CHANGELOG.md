@@ -2,14 +2,14 @@
 
 ## 1.1.0
 
-- Добавлен собственный креденшл **Telegram Plus API** (`telegramPlusApi`): токен, base URL и **прокси**.
-- Прокси из креденшла передаётся в запрос и перекрывает глобальные `HTTP_PROXY`/`HTTPS_PROXY`/`ALL_PROXY`.
-- Нода больше не зависит от встроенного `telegramApi`.
+- Added the dedicated **Telegram Plus API** credential (`telegramPlusApi`): token, base URL and an optional **proxy**.
+- The proxy from the credential is passed to the request and overrides the global `HTTP_PROXY` / `HTTPS_PROXY` / `ALL_PROXY` variables.
+- The node no longer depends on the built-in `telegramApi` credential.
 
 ## 1.0.0
 
-- Первый выпуск: операции `sendMessage`, `editMessageText`, `deleteMessage`, `answerCallbackQuery`.
-- Динамическая инлайн-клавиатура (JSON, любое число кнопок).
-- Таймаут запроса (`Options → Timeout (ms)`, по умолчанию 15 000).
-- Запросы через `helpers.httpRequest` (учитывают глобальный прокси, в отличие от встроенной ноды Telegram).
-- Без рантайм-зависимостей: не требует `n8n-workflow`.
+- First release: `sendMessage`, `editMessageText`, `deleteMessage`, `answerCallbackQuery`.
+- Dynamic inline keyboard as JSON (any number of buttons).
+- Request timeout (`Options → Timeout (ms)`, 15 000 by default).
+- Requests go through `helpers.httpRequest`, so the global proxy settings apply.
+- No runtime dependencies (does not require `n8n-workflow`).
