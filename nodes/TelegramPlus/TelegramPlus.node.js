@@ -23,6 +23,7 @@ class TelegramPlus {
 		this.description = {
 			displayName: 'Telegram Plus',
 			name: 'telegramPlus',
+			icon: 'file:telegram.svg',
 			group: ['output'],
 			version: 1,
 			subtitle: '={{ $parameter["operation"] }}',

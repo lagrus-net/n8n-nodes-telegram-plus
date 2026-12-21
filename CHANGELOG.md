@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Added the node icon (`nodes/TelegramPlus/telegram.svg`), so the editor shows the Telegram glyph instead of a placeholder.
+
 ## 1.1.0
 
 - Added the dedicated **Telegram Plus API** credential (`telegramPlusApi`): token, base URL and an optional **proxy**.
