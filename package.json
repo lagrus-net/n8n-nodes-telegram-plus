@@ -1,0 +1,50 @@
+{
+  "name": "n8n-nodes-telegram-plus",
+  "version": "1.1.0",
+  "description": "Telegram Bot API node for n8n with dynamic inline keyboards, explicit timeouts and a per-credential HTTP proxy",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "telegram",
+    "telegram-bot",
+    "inline-keyboard",
+    "proxy"
+  ],
+  "license": "MIT",
+  "author": "lag rus <727@m6x.ru>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lagrus-net/n8n-nodes-telegram-plus.git"
+  },
+  "homepage": "https://github.com/lagrus-net/n8n-nodes-telegram-plus#readme",
+  "bugs": {
+    "url": "https://github.com/lagrus-net/n8n-nodes-telegram-plus/issues"
+  },
+  "main": "nodes/TelegramPlus/TelegramPlus.node.js",
+  "files": [
+    "nodes",
+    "credentials",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "n8n": {
+    "nodes": [
+      "nodes/TelegramPlus/TelegramPlus.node.js"
+    ],
+    "credentials": [
+      "credentials/TelegramPlusApi.credentials.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "check": "node --check nodes/TelegramPlus/TelegramPlus.node.js && node --check credentials/TelegramPlusApi.credentials.js",
+    "pack": "npm pack",
+    "publish:dry": "npm publish --dry-run"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
